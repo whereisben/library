@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
+    <title>Library</title>
+</head>
+<body>
+    <h1>Library</h1>
+    <form>
+        <legend>Add a new book</legend>
+        <fieldset>
+            <div class="title">
+            <label for="bookTitle">Title</label>
+            <input type="text" name="title" id="bookTitle" required>
+        </div>
+
+        <div class="author">
+            <label for="bookAuthor">Author</label>
+            <input type="text" name="author" id="bookAuthor" required>
+        </div>
+
+        <div class="pages">
+            <label for="bookPages">Pages</label>
+            <input type="number" name="pages" id="bookPages" required>
+        </div>
+        
+        <button type="submit" id="addBook">Add Book</button>
+        </fieldset>
+        
+    </form>
+
+    <div class="bookDisplay">
+        <div class="titleDisplay">
+            <h3>Title</h3>
+        </div>
+        <div class="authorDisplay">
+            <h3>Author</h3>
+        </div>
+        <div class="pagesDisplay">
+            <h3>Pages</h3>
+        </div>
+        <div class="readStatus">
+            <h3>Read Status</h3>
+        </div>
+        <div class="remove">
+            <h3>Remove</h3>
+        </div>
+    </div>
+</body>
+</html>

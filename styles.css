@@ -1,0 +1,153 @@
+/* 1. Use a more-intuitive box-sizing model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+* {
+  margin: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  /* 4. Add accessible line-height */
+  line-height: 1.5;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 6. Improve media defaults */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+/*
+  10. Create a root stacking context
+*/
+#root, #__next {
+  isolation: isolate;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+    font-family: Roboto, Arial, sans-serif;
+    background-color: #EBEFEE;
+    color: #4A413C;
+}
+
+h1 {
+    text-align: center;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+legend {
+    font-size: large;
+    font-weight: bold;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: fit-content;
+    gap: 4px;
+}
+
+fieldset {
+    display: flex;
+    gap: 2rem;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #4A413C;
+}
+
+input {
+    background-color: #CCB499;
+    border: 0;
+    border-radius: 8px;
+    height: 1.5rem;
+    padding-left: 5px;
+    color: #4A413C;
+}
+
+input:focus {
+    outline: 0;
+    box-shadow: 0 0 8px #C8906D;
+}
+
+button {
+    background-color: #C8906D;
+    cursor: pointer;
+    border: 0;
+    border-radius: 8px;
+    color: #4A413C;
+    padding: 0px 12px;
+}
+
+.bookDisplay {
+    width: 780px;
+    color: white;
+    display: grid;
+    background-color: #4A413C;
+    grid-template-columns: repeat(5, 1fr);
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.bookDisplay .titleDisplay,
+.bookDisplay .authorDisplay,
+.bookDisplay .pagesDisplay,
+.bookDisplay .readStatus,
+.bookDisplay .remove {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-auto-rows: 1.5rem;
+    align-items: center;
+    justify-items: center;
+    gap: 16px;
+}
+
+.readStatus button {
+    background-color: #BB6C43;
+    width: 75%;
+    color: #4A413C;
+}
+
+.remove img {
+    cursor: pointer;
+}
+
