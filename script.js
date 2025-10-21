@@ -6,11 +6,13 @@ const readDisplay = document.querySelector('.readStatus');
 const removeDisplay = document.querySelector('.remove')
 const form = document.querySelector('form')
 
-function Book(title,author,pages) {
-    this.title = title;
-    this.author = author;
-    this.pages = pages;
-    this.id = crypto.randomUUID()
+class Book {
+    constructor(title,author,pages) {
+        this.title = title;
+        this.author = author;
+        this.pages = pages
+    }
+    id = crypto.randomUUID();
 }
 
 function addBookToLibrary(title,author,pages) {
@@ -43,6 +45,12 @@ function delBook(e) {
     for (let readStatus of readDisplay.children) {
         if (readStatus.id === targetID) {
             readDisplay.removeChild(readStatus);
+        }
+    }
+
+    for (let book of myLibrary) {
+        if (book.id === target.id) {
+            myLibrary.splice(myLibrary.indexOf(book),1)
         }
     }
 }
